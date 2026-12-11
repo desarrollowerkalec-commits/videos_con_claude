@@ -9,25 +9,36 @@ Fuente: `transcripcion/summit-2026-12-10.vtt` (subtítulos automáticos de Zoom 
 > sin verificar contra el audio.** Para saber quién habla: Daniela usa voseo ("vos", "tenés"); el mexicano/colombiano
 > usa "tú", "ándale", "güey". Es una pista, no una prueba.
 
-## Orden del día (tiempos del .vtt; lo marcado "?" hay que confirmar con el programa oficial en summit.drea.com.ar)
+## Programa OFICIAL (fuente: summit.drea.com.ar/programa y /speakers, leído el 2026-12-11)
 
-| Desde | Hasta (aprox.) | Quién / qué | Nota |
+Jueves 10/12/2026, 11:00–18:10 hs Argentina (UTC−3), online en vivo, 9 referentes. La grabación se llama
+`GMT20261210-135433` → arranca ≈ **10:54:33 hs Argentina**: tiempo del .vtt ≈ hora del programa − 10:54:33.
+**En la práctica el día se corrió** (Vane empieza en el .vtt 1:49:52 ≈ 12:44, y el programa dice 12:50): usar el
+.vtt para cortar, el programa para nombres, roles y títulos.
+
+| Programa (ART) | Quién · rol oficial | Título oficial | En el .vtt |
 |---|---|---|---|
-| 0:02:54 | 0:09:20 | Sala abierta, bienvenida y agenda (Daniela) | |
-| 0:09:20 | 0:43:50 | **Daniela Werkalec** — agentes de IA como empleados, "inmobiliaria híbrida" | |
-| 0:44:09 | ~1:43 | **Víctor Olivari** — tasaciones y compraventa con IA | |
-| 1:44:13 | 1:49:00 | Espacio publicitario / agradecimiento a marcas | |
-| 1:49:52 | 2:24:43 | **Vane Monroe** — entrevista de Daniela (pregrabada) | preguntas hasta 2:28:09 |
-| 2:28:09 | 2:51:18 | Pausa hasta las 13:50 (placa) | |
-| 2:56:04 | 3:54:05 | **Leo Larrea** — marca personal; casos Vancini, Mariana Stange, Santiago Magne | desde España |
-| 3:54:26 | ? | orador ? (asincronismo: "mi negocio avanza aunque yo no esté") | ¿Seque Novarino? |
-| ? | 4:32:52 | **Gustavo Ortolá** — herramienta de valores de oferta y demanda | límites ? |
-| 4:33:08 | 5:11:26 | orador ? ("esto vale oro") | ? |
-| 5:11:59 | 5:44:21 | **Milagros** — WhatsApp / leads | apellido ? |
-| 5:44:57 | ~6:04:40 | **Marcos Lewis** — video | apellido a confirmar |
-| ~6:05 | 6:15:12 | Cierre previo / presentación de Nexon (Daniela) | ? |
-| 6:15:41 | ~7:19 | **Nexon Perdomo** (Colombia) — cierre, método de formación | transcrito "Nexon Pardomo" |
-| 7:20:17 | 7:23:12 | Cierre de Daniela | |
+| 11:00–11:35 | **Daniela Werkalec** · Directora, Werkalec & Asociados / DREA | Del CRM al ARM: agentes de IA para tu inmobiliaria | 0:09:20 → 0:43:50 |
+| 11:35–11:40 | Espacio publicitario | | |
+| 11:40–12:40 | **Victor Olivari** · Abogado y corredor inmobiliario, especialista en tasaciones con IA | Tasaciones, ventas y alquileres con IA | 0:44:09 → ~1:43 |
+| 12:40–12:50 | Marca: TU RED INMOBILIARIA (Córdoba) | | 1:44:13 → 1:49:00 |
+| 12:50–13:25 | **Vane Monroe** · Fundadora de Cracks Inmobiliarios · Marketing digital y YouTube | YouTube y redes sociales para generar consultas inmobiliarias | 1:49:52 → 2:24:43 (preguntas hasta 2:28:09) |
+| 13:25–13:30 | Espacio publicitario | | pausa hasta 2:51:18 |
+| 13:30–14:30 | **Leo Larrea Velasco** · Consultor de marca personal y marketing digital | Marca personal que genera consultas | 2:56:04 → 3:54:05 |
+| 14:30–14:40 | Marca: 2Clics | | 3:54:26 → |
+| 14:40–15:20 | **Gustavo Ortola** · Creador de El Método, socio estratégico de InmoRadar | InmoRadar: inteligencia de mercado con IA | → 4:32:52 (límite inicial a confirmar) |
+| 15:20–15:55 | **Zeke Novarino** · Ingeniero industrial, Chief AI Officer (CAIO) | Chief AI Officer: el director de orquesta de la tecnología de tu inmobiliaria | ~4:33 → 5:11:26 |
+| 15:55–16:00 | Espacio publicitario | | |
+| 16:00–16:30 | **Milagros Bressani** · Especialista en WhatsApp Marketing para inmobiliarias | WhatsApp 2027: difusiones que cuidan tu línea y tu presupuesto | 5:11:59 → 5:44:21 |
+| 16:30–16:35 | Espacio publicitario | | |
+| 16:35–16:55 | **Marcos Lewis** · CEO & Founder, LMTM | Contenido inmobiliario que genera consultas: equipo, drones y formatos | 5:44:57 → ~6:04:40 |
+| 16:55–17:05 | Marca: GFI (Rosario) | | ~6:05 → 6:15 |
+| 17:05–18:05 | **Nelson Perdomo** · Especialista en marketing inmobiliario, Fundador de UMIN | Marketing inmobiliario con IA: cómo captar, vender y operar como empresa en 2027 | 6:15:41 → ~7:19 |
+| 18:05–18:10 | Cierre del Summit — Daniela Werkalec | | 7:20:17 → 7:23:12 |
+
+> La web aclara: *"Los enfoques se terminarán de definir con cada referente. La agenda puede actualizarse."*
+> Nombres bien escritos: Vane **Monroe**, Nelson **Perdomo** (el subtitulado dice "Nexon"), Zeke Novarino ("Seque"),
+> Gustavo Ortola (sin tilde), Victor Olivari (sin tilde en la web). Fotos oficiales: `summit.drea.com.ar/assets/fotos/`.
 
 ## Vane Monroe — lo que realmente dijo (1:49:52 → 2:24:43)
 
