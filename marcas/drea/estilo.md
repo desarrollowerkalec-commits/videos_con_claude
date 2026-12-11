@@ -70,8 +70,23 @@ Space Grotesk; **para video se unifica todo en Space Grotesk** salvo que Daniela
 - Isotipo "D" (líneas de circuito) + wordmark: **SUMMIT** en blanco y **DREA** en verde menta (versión Summit).
   La versión de **DREA a secas** (drea.com.ar) puede variar: **a confirmar con Daniela** si es el mismo isotipo
   con solo "DREA".
-- Archivos en `editor-video-ia/assets/logos/` (`drea-logo.png`, `summit-drea-logo.png`, isotipos) — **pendientes
-  de que Daniela los pase** en PNG transparente.
+- **Isotipo "D" (listo, sacado de la diapositiva `presentacion_IA_Visual_Inmobiliaria_2026_SEPT`):**
+  `editor-video-ia/assets/logos/drea-isotipo-menta.png` (`#08EFB3`) y `drea-isotipo-blanco.png` (`#F7FFFF`),
+  1200×1200 con transparencia. Ojo: el original es un **raster de 300×300** (en la diapositiva era gris, para
+  fondo claro); lo recoloreé desde su máscara y lo escalé ×4 con bordes afilados. Sirve hasta ~400 px de ancho; para
+  más grande o impresión hace falta el **vector** original.
+- **Wordmark** ("SUMMIT DREA" / "DREA" en texto): **NO está en esa diapositiva**. Hasta tener el archivo, sale de
+  la pieza de video del espacio publicitario (isotipo + texto en Space Grotesk Bold) o se escribe en fuente.
+  Pendiente: `drea-logo.png` y `summit-drea-logo.png` completos.
+
+## Patrón de bloques "esfumado"
+
+- Es el isotipo ampliado y repetido en diagonal (bloques con curvas cóncavas), usado como **textura de fondo**.
+- Archivo: `editor-video-ia/assets/logos/drea-patron-bloques.png` (1000×1000, transparente, color `#98D0B8`).
+  En la diapositiva original va al **≈ 20 % de opacidad** sobre blanco; sobre el azul petróleo usar **6–12 %**.
+- Uso: una o dos tiras grandes cortadas por el borde (nunca centradas), en diagonal ascendente hacia la derecha
+  (igual que la ola), con **blur suave y máscara de degradé** para que se esfume hacia el centro. Nunca detrás del
+  texto principal ni del subtítulo.
 - Posición en clip: esquina **superior izquierda**, ancho ≈ 18 % del cuadro en 16:9; en 9:16 ≈ 38 % del ancho,
   dentro de la zona segura (y ≥ 250). Fijo durante todo el clip.
 
