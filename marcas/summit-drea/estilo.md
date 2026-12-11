@@ -26,6 +26,20 @@ subtítulos + logo**.
 - **Nombres y roles de oradores se confirman con Daniela** (Whisper escribe mal los nombres propios; no deducirlos
   de la transcripción). Ideal: agenda con orador y horario.
 
+## Fuente de texto: la transcripción de Zoom (no Whisper)
+
+Daniela pasó el `.vtt` de toda la grabación (`marcas/summit-drea/transcripcion/summit-2026-12-10.vtt`) y el mapa del
+día está en `marcas/summit-drea/programa.md`. **Títulos, hooks y bajadas salen de lo que realmente se dijo**, con
+tiempo y cita. Reglas: (1) subtitulado automático sin etiquetas de quién habla: confirmar contra audio antes de
+atribuir una frase; (2) nombres y marcas mal escritos: usar los del programa oficial (summit.drea.com.ar); (3)
+afirmaciones del orador que no se pueden verificar van atribuidas ("según X"), nunca como dato de la marca.
+Si el título oficial de la web no coincide con lo que se dijo, **lo decide Daniela** (en Vane Monroe eligió el del contenido).
+
+Plantilla de la placa de orador (Remotion): `editor-video-ia/references/reels/drea/` (props: nombre, charla, foto y
+punto de la cara; kicker "ENTREVISTA" o "CHARLA" según el formato). Para renderizar: copiar `src/` a
+`edicion-xxx/remotion/`, enlazar `node_modules` del motor y poner en `public/`: `fonts/SpaceGrotesk-*.ttf`,
+`isotipo.png` (= `drea-isotipo-menta-recorte.png`), `patron.png` (= `drea-patron-bloques.png`) y la foto.
+
 ## Pipeline específico (Zoom largo)
 
 1. Reducir el archivo en la compu de Daniela (720p, audio AAC 96k) y partirlo en bloques de 30–60 min.
