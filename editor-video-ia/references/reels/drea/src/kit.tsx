@@ -5,7 +5,7 @@ import { continueRender, delayRender, interpolate, Easing, staticFile, Img } fro
 export const C = {
   bg0: "#06181C", bg1: "#0A2B2E", bg2: "#0B3346",
   menta: "#08EFB3", mentaCard: "#1EC985", drea: "#12C07D",
-  texto: "#E6ECF2", wordmark: "#EFF1F5", bajada: "#8DA8B5", url: "#758B97", kicker: "#2ECB96",
+  texto: "#E6ECF2", wordmark: "#EFF1F5", bajada: "#9DB6C2", url: "#758B97", kicker: "#2ECB96",
   barrita: "#F8C810",
   // degradé apagado de la tarjeta de vidrio (medido en "Inicio Espacio Publicitario v2")
   grad: "linear-gradient(90deg,#23D99A 0%,#1FD2B2 22%,#18C1D1 50%,#50B8AE 72%,#A7AE65 88%,#C6A94F 100%)",

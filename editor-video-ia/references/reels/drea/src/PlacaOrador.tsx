@@ -18,6 +18,9 @@ export const PlacaOrador: React.FC<PlacaProps> = (p) => {
   useFonts();
   const f = useCurrentFrame(); const t = f / FPS;
   const D = 420; const s = D / p.recorte;
+  // tamaños adaptativos: nombres largos y títulos largos no deben desbordar la columna de 880 px
+  const nameSize = Math.max(72, Math.min(112, Math.floor(880 / (p.nombre.length * 0.6))));
+  const titleSize = p.charla.length <= 60 ? 44 : 38;
   const escena = interpolate(t, [0, 0.45, 5.55, 6], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const salida = interpolate(t, [5.0, 5.6], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const blurSalida = salida * 18;
@@ -50,11 +53,11 @@ export const PlacaOrador: React.FC<PlacaProps> = (p) => {
           </div>
 
           {/* texto */}
-          <div style={{ position: "absolute", left: 640, top: 186, width: 880 }}>
+          <div style={{ position: "absolute", left: 640, top: 158, width: 880, height: D + 20, display: "flex", flexDirection: "column", justifyContent: "center" }}>
             <div style={{ fontWeight: 700, fontSize: 27, letterSpacing: "0.5em", color: C.kicker, opacity: kick, transform: `translateY(${(1 - kick) * 10}px)` }}>
               {(p.kicker ?? "CHARLA")}
             </div>
-            <div style={{ marginTop: 22, display: "flex", flexWrap: "wrap", gap: "0 28px", fontWeight: 700, fontSize: 112, lineHeight: 1.04, letterSpacing: "-0.02em" }}>
+            <div style={{ marginTop: 22, display: "flex", flexWrap: "nowrap", whiteSpace: "nowrap", gap: `0 ${Math.round(nameSize * 0.25)}px`, fontWeight: 700, fontSize: nameSize, lineHeight: 1.04, letterSpacing: "-0.02em" }}>
               {palabras.map((w, i) => {
                 const q = prog(f, 1.75 + i * 0.14, 2.35 + i * 0.14);
                 return <span key={i} style={{ opacity: q, filter: `blur(${(1 - q) * 14}px)`, transform: `translateY(${(1 - q) * 16}px)`,
@@ -63,8 +66,8 @@ export const PlacaOrador: React.FC<PlacaProps> = (p) => {
               })}
             </div>
             <div style={{ marginTop: 30, width: 72, height: 10, borderRadius: 5, background: C.barrita, opacity: titulo, transform: `scaleX(${titulo})`, transformOrigin: "left" }} />
-            <div style={{ marginTop: 30, fontWeight: 500, fontSize: 44, lineHeight: 1.18, color: C.texto, opacity: titulo, transform: `translateY(${(1 - titulo) * 14}px)` }}>{p.charla}</div>
-            {p.bajada && <div style={{ marginTop: 22, fontWeight: 400, fontSize: 26, lineHeight: 1.35, color: C.bajada, opacity: baj }}>{p.bajada}</div>}
+            <div style={{ marginTop: 30, fontWeight: 500, fontSize: titleSize, lineHeight: 1.18, color: C.texto, opacity: titulo, transform: `translateY(${(1 - titulo) * 14}px)`, textWrap: "balance" as any }}>{p.charla}</div>
+            {p.bajada && <div style={{ marginTop: 22, fontWeight: 500, fontSize: 28, lineHeight: 1.3, color: C.bajada, textWrap: "balance" as any, opacity: baj }}>{p.bajada}</div>}
           </div>
         </Tarjeta>
         <div style={{ position: "absolute", top: 952, left: 0, right: 0, textAlign: "center", fontWeight: 500, fontSize: 26, letterSpacing: "0.12em", color: C.url, opacity: url * (1 - salida) }}>
