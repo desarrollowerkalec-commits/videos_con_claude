@@ -79,6 +79,46 @@ Space Grotesk; **para video se unifica todo en Space Grotesk** salvo que Daniela
   la pieza de video del espacio publicitario (isotipo + texto en Space Grotesk Bold) o se escribe en fuente.
   Pendiente: `drea-logo.png` y `summit-drea-logo.png` completos.
 
+## Tarjeta de vidrio (placa oficial de presentación — pieza "Inicio Espacio Publicitario v2")
+
+Pieza hecha por Daniela con Claude en el chat (5 s, 1920×1080, 30 fps, H.264 + audio). **El código original no
+está en este repo**: se reconstruye en Remotion desde estas medidas. Referencias: `marcas/drea/referencia/
+placa-vidrio-fotograma.png` (fotograma a los 3 s) y `placa-vidrio-secuencia.png` (hoja de contactos).
+
+**Geometría (1920×1080):**
+- Tarjeta: x 167→1754, y 217→937 (**1587×720**, ≈ 83 % × 67 % del cuadro), radio ≈ 16 px, borde de 1 px
+  translúcido (`rgba(255,255,255,.25)` aprox.), relleno vidrio esmerilado (backdrop-blur) casi transparente;
+  dentro se ve el bokeh del fondo. Centrada en x, algo baja en y (el centro de la tarjeta cae en y ≈ 577).
+- Logo (isotipo + wordmark) centrado arriba, y ≈ 250→375, isotipo ≈ 130 px de alto.
+- Kicker "INICIO DEL": caps, tracking muy abierto (~0.5 em), ≈ 28 px, y ≈ 480, verde `#2ECB96`.
+- Titular: Space Grotesk **Bold ≈ 130 px**, y ≈ 540→660. Primera palabra `#E6ECF2`; segunda con degradé.
+- Bajada: Space Grotesk Regular ≈ 38 px, `#8DA8B5`, y ≈ 708.
+- URL: **fuera y debajo de la tarjeta**, y ≈ 952, ≈ 26 px, tracking abierto, `#758B97`.
+
+**Color en esta pieza (más apagado que la placa de orador; usar esta variante dentro de la tarjeta de vidrio):**
+- Isotipo `#1EC985`, "DREA" `#12C07D`, "SUMMIT" `#EFF1F5`.
+- Degradé de la palabra destacada, de izq. a der.: `#23D99A` → `#1FD2B2` → `#1ACBC1` → `#18C1D1` → `#50B8AE` →
+  `#A7AE65` → `#C6A94F` (cierra en **ámbar apagado**, no en amarillo vivo).
+- Fondo: negro azulado `#0E3030` con bokeh verde `#1D4443` a la izquierda y azul petróleo a la derecha.
+
+**Línea de tiempo (aprox.):**
+| t | evento |
+|---|---|
+| 0.0 s | negro |
+| 0.3–0.8 s | entra desde negro; **barrido de vidrio en diagonal** cruza el cuadro y deja la tarjeta |
+| 0.8–1.2 s | el logo aparece (isotipo se dibuja/se enfoca, luego el texto) |
+| 1.2–1.8 s | titular entra con **blur → nítido**, palabra por palabra |
+| 1.8–2.3 s | bajada y URL hacen fade-in |
+| 2.3–4.2 s | sostiene (bokeh se mueve despacio) |
+| 4.2–4.8 s | un segundo barrido de vidrio en diagonal borra el texto con blur |
+| 4.8–5.0 s | a negro |
+
+Audio: tiene pista de sonido propia (promedio −14 dB, pico −0.9 dB). **Revisar el nivel antes de mezclarlo** con la
+voz de un orador.
+
+**Reuso para placa de orador:** misma tarjeta, la foto del orador en círculo a la izquierda o arriba del nombre,
+nombre con degradé, rol en blanco, barrita amarilla; el patrón de bloques esfumado detrás.
+
 ## Patrón de bloques "esfumado"
 
 - Es el isotipo ampliado y repetido en diagonal (bloques con curvas cóncavas), usado como **textura de fondo**.
