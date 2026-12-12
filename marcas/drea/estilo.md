@@ -119,6 +119,15 @@ voz de un orador.
 **Reuso para placa de orador:** misma tarjeta, la foto del orador en círculo a la izquierda o arriba del nombre,
 nombre con degradé, rol en blanco, barrita amarilla; el patrón de bloques esfumado detrás.
 
+## Placa de cierre de charla
+
+Misma tarjeta de vidrio, animación y sonido que la de presentación (`drea-placa-sonido.wav`), **sin foto y con el mensaje
+centrado** (el titular va a ancho completo, ≈ 100 px). Estructura: kicker ("EL DESAFÍO", "EN RESUMEN"…) · titular de
+1–2 líneas con degradé · barrita amarilla · bajada de 1–2 líneas · firma abajo ("Nombre · título de la charla") · URL
+fuera de la tarjeta. **El texto sale de lo que el orador dijo en el cierre de su charla** (cita y tiempo en
+`editor-video-ia/references/reels/drea/src/cierres.ts`), nunca inventado. Componente: `PlacaCierre.tsx`.
+Daniela (Del CRM al ARM): "Deleguen lo repetitivo. Potencien lo humano." + desafío de 30 días [0:40:03–0:41:36].
+
 ## Patrón de bloques "esfumado"
 
 - Es el isotipo ampliado y repetido en diagonal (bloques con curvas cóncavas), usado como **textura de fondo**.
