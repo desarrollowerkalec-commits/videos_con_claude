@@ -10,7 +10,9 @@ export type SponsorProps = {
   kicker?: string;       // default "SPONSOR DEL SUMMIT"
   descriptor: string;    // qué hace, una línea
   bajada?: string;       // quién presenta
-  clics: [number, number]; // segundos en que ocurre cada clic
+  clics?: number[]; // segundos en que ocurre cada clic (opcional)
+  icoBg?: string;        // fondo del disco cuando hay ícono (default blanco)
+  icoW?: number;         // ancho del ícono dentro del disco (default 270)
   url?: string;
 };
 
@@ -34,7 +36,7 @@ export const PlacaSponsor: React.FC<SponsorProps> = (p) => {
     const q = (t - t0) / 0.7;
     return q < 0 || q > 1 ? null : q;
   };
-  const hundir = p.clics.reduce((a, c) => { const q = (t - c) / 0.18; return q >= 0 && q <= 1 ? Math.max(a, Math.sin(q * Math.PI)) : a; }, 0);
+  const hundir = (p.clics ?? []).reduce((a, c) => { const q = (t - c) / 0.18; return q >= 0 && q <= 1 ? Math.max(a, Math.sin(q * Math.PI)) : a; }, 0);
   const letras = p.nombre.split("");
 
   return (
@@ -47,7 +49,7 @@ export const PlacaSponsor: React.FC<SponsorProps> = (p) => {
 
           {/* disco con monograma y dos pulsos de clic */}
           <div style={{ position: "absolute", left: 90, top: 158, width: D + 20, height: D + 20 }}>
-            {p.clics.map((c, i) => {
+            {(p.clics ?? []).map((c, i) => {
               const q = pulso(c); if (q === null) return null;
               const e = 1 - Math.pow(1 - q, 3);
               return <div key={i} style={{ position: "absolute", inset: 0, borderRadius: "50%", border: "5px solid #23D99A", opacity: (1 - q) * 0.9, transform: `scale(${1 + e * 0.38})` }} />;
@@ -55,8 +57,8 @@ export const PlacaSponsor: React.FC<SponsorProps> = (p) => {
             <div style={{ position: "absolute", inset: 0, borderRadius: "50%", opacity: disco, filter: `blur(${(1 - disco) * 14}px)`,
               transform: `scale(${(0.86 + 0.14 * disco) * (1 - 0.045 * hundir)})`,
               background: `conic-gradient(from ${ang}deg, #23D99A, #18C1D1, #C6A94F, #18C1D1, #23D99A)`, boxShadow: "0 0 70px rgba(35,217,154,.28)" }}>
-              <div style={{ position: "absolute", inset: 10, borderRadius: "50%", background: p.icono ? "#FFFFFF" : "linear-gradient(160deg,#0C3A3F,#08242B)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                {p.icono ? <Img src={staticFile(p.icono)} style={{ width: 270, height: "auto" }} /> : <span style={{ fontWeight: 700, fontSize: 250, lineHeight: 1, letterSpacing: "-0.04em", background: C.grad, WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent" }}>{p.monograma}</span>}
+              <div style={{ position: "absolute", inset: 10, borderRadius: "50%", overflow: "hidden", background: p.icono ? (p.icoBg ?? "#FFFFFF") : "linear-gradient(160deg,#0C3A3F,#08242B)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                {p.icono ? <Img src={staticFile(p.icono)} style={{ width: p.icoW ?? 270, height: "auto" }} /> : <span style={{ fontWeight: 700, fontSize: 250, lineHeight: 1, letterSpacing: "-0.04em", background: C.grad, WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent" }}>{p.monograma}</span>}
               </div>
             </div>
           </div>

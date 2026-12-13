@@ -2,10 +2,10 @@ import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { C, Fondo, Wordmark, useFonts } from "./kit";
 
-export type MiniProps = { kicker: string; l1: string; l2?: string; bajada: string; nombre: string; foto: string; pos?: string; url?: string; size?: number; panelW?: number; panelH?: number; logo?: boolean };
+export type MiniProps = { kicker: string; l1: string; l2?: string; bajada: string; nombre: string; foto: string; pos?: string; url?: string; size?: number; panelW?: number; panelH?: number; logo?: boolean; panelBg?: string };
 
 // Miniatura 16:9 (1920×1080; YouTube la reduce a 1280×720). Texto a la izquierda, foto a la derecha.
-export const Miniatura: React.FC<MiniProps> = ({ kicker, l1, l2, bajada, nombre, foto, pos = "50% 8%", url = "summit.drea.com.ar", size = 190, panelW = 660, panelH = 900, logo = false }) => {
+export const Miniatura: React.FC<MiniProps> = ({ kicker, l1, l2, bajada, nombre, foto, pos = "50% 8%", url = "summit.drea.com.ar", size = 190, panelW = 660, panelH = 900, logo = false, panelBg }) => {
   useFonts();
   const grad = { background: C.grad, WebkitBackgroundClip: "text", color: "transparent" } as React.CSSProperties;
   return (
@@ -25,7 +25,7 @@ export const Miniatura: React.FC<MiniProps> = ({ kicker, l1, l2, bajada, nombre,
       <div style={{ position: "absolute", right: 90, top: (1080 - panelH) / 2, width: panelW, height: panelH, borderRadius: 28, padding: 8,
         background: "linear-gradient(160deg, rgba(8,239,179,.95), rgba(24,193,209,.7) 55%, rgba(198,169,79,.8))",
         boxShadow: "0 40px 90px rgba(0,0,0,.45)" }}>
-        <div style={{ position: "relative", width: "100%", height: "100%", borderRadius: 21, overflow: "hidden", background: logo ? "#FFFFFF" : undefined }}>
+        <div style={{ position: "relative", width: "100%", height: "100%", borderRadius: 21, overflow: "hidden", background: logo ? (panelBg ?? "#FFFFFF") : undefined }}>
           <Img src={staticFile(foto)} style={{ width: "100%", height: "100%", objectFit: logo ? "contain" : "cover", objectPosition: pos, padding: logo ? 56 : 0, boxSizing: "border-box" }} />
           {!logo && <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 260, background: "linear-gradient(0deg, rgba(6,24,28,.92) 0%, rgba(6,24,28,0) 100%)" }} />}
           {!logo && <div style={{ position: "absolute", left: 36, bottom: 32, fontSize: 54, fontWeight: 700, color: "#F7FFFF", letterSpacing: "-0.01em" }}>{nombre}</div>}

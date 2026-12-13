@@ -27,4 +27,7 @@ export const MINIATURAS: (MiniProps & { id: string })[] = [
   // 2clics (sponsor) — gancho [6:08:05] "hago un clic, elijo página web y 2 clics y listo, difundido" (subtítulo automático: verificar contra audio). Sin foto: va el logo oficial sobre panel blanco.
   { id: "mini-2clics", kicker: "SUMMIT DREA 2026 · SPONSOR", l1: "Cargá una vez.", l2: "Difundí con\ndos clics.", size: 116,
     bajada: "Propiedades, portales y consultas\nen un solo lugar", nombre: "2clics", foto: "logos/2clics-logo-recorte.png", pos: "50% 50%", panelW: 600, panelH: 360, logo: true },
+  // GFI — gancho: cierre del video [8:50] "De colega a colega crecemos todos" (audio transcripto con Whisper). Logo oficial sobre panel negro.
+  { id: "mini-gfi", kicker: "SUMMIT DREA 2026 · PRESENTACIÓN", l1: "De colega", l2: "a colega.", size: 150,
+    bajada: "Grupo Foro Inmobiliario:\nla plataforma de los\ncorredores matriculados", nombre: "GFI", foto: "logos/gfi-logo.png", pos: "50% 50%", panelW: 560, panelH: 560, logo: true, panelBg: "#000000" },
 ];

@@ -52,4 +52,8 @@ export const CIERRES: Cierre[] = [
   { id: "cierre-2clics", kicker: "SPONSOR DEL SUMMIT", lineas: ["Todo centralizado", "en un mismo lugar."],
     bajada: "Cargá tus propiedades, difundilas en los portales y recibí las consultas en la misma aplicación.",
     firma: "2clics · Sponsor del Summit DREA 2026" },
+  // GFI — [8:31 y 8:50 del video GFI.mp4] "hecha por y para los corredores inmobiliarios… De colega a colega crecemos todos". Sin precios ni "gratis" (vigencia incierta; la web del Summit dice que los beneficios de empresas no van en las grabaciones).
+  { id: "cierre-gfi", kicker: "SU MENSAJE FINAL", lineas: ["De colega a colega,", "crecemos todos."],
+    bajada: "Una plataforma hecha por y para los corredores inmobiliarios matriculados.",
+    firma: "Grupo Foro Inmobiliario · foroinmobiliario.com.ar" },
 ];

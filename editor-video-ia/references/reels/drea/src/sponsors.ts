@@ -7,4 +7,8 @@ export const SPONSORS: (SponsorProps & { id: string })[] = [
   { id: "sponsor-2clics", nombre: "2clics", monograma: "2", icono: "logos/2clics-icono.png", kicker: "SPONSOR DEL SUMMIT",
     descriptor: "Cargá, difundí y gestioná tus propiedades y consultas en un solo lugar",
     bajada: "Presenta Hernán, cofundador", clics: [1.55, 2.0] },
+  // GFI · Grupo Foro Inmobiliario — video enviado por Daniela (GFI.mp4, 9 min), transcripto con Whisper. Placa con lo que ellos dicen de sí mismos.
+  { id: "sponsor-gfi", nombre: "GFI", monograma: "GFI", icono: "logos/gfi-logo.png", icoBg: "#000000", icoW: 330, kicker: "PRESENTA SU PLATAFORMA",
+    descriptor: "La plataforma de los corredores inmobiliarios matriculados",
+    bajada: "Grupo Foro Inmobiliario · 13 años de colega a colega", url: "summit.drea.com.ar" },
 ];
