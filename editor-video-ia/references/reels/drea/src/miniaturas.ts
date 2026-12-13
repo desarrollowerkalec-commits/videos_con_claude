@@ -11,4 +11,8 @@ export const MINIATURAS: (MiniProps & { id: string })[] = [
   // Leo Larrea Velasco — gancho [3:18:39] "Si no te conocen, ¿cómo te van a contratar?" (subtítulo automático: verificar contra audio).
   { id: "mini-leo", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Si no te conocen,", l2: "¿cómo te van a\ncontratar?", size: 118,
     bajada: "Marca personal que genera consultas", nombre: "Leo Larrea Velasco", foto: "fotos/leo.jpeg", pos: "50% 30%", panelW: 600, panelH: 600 },
+  // Gustavo Ortola — gancho [4:09:39] "pensar estratégicamente implica ver lo que otros no ven…" (subtítulo automático: verificar contra audio).
+  // Foto de 200×200: marco chico para no pixelarla.
+  { id: "mini-gustavo", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Ver lo que otros", l2: "no ven.", size: 130,
+    bajada: "InmoRadar: inteligencia de mercado con IA", nombre: "Gustavo Ortola", foto: "fotos/gustavo.jpeg", pos: "50% 30%", panelW: 480, panelH: 480 },
 ];
