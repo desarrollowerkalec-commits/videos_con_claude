@@ -18,4 +18,7 @@ export const MINIATURAS: (MiniProps & { id: string })[] = [
   // Zeke Novarino — gancho [4:53:39] "el consejo principal es: hacé algo mañana, algo" (subtítulo automático: verificar contra audio). Foto 516×508.
   { id: "mini-zeke", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Hacé algo", l2: "mañana. Algo.", size: 140,
     bajada: "Chief AI Officer:\nel director de orquesta de la\ntecnología de tu inmobiliaria", nombre: "Zeke Novarino", foto: "fotos/zeke.png", pos: "50% 25%", panelW: 560, panelH: 560 },
+  // Milagros Bressani — gancho [5:43:33] "conversaciones, no difusión" (subtítulo automático: verificar contra audio). Foto 1122×1402.
+  { id: "mini-milagros", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Conversaciones,", l2: "no difusión.", size: 128,
+    bajada: "WhatsApp para inmobiliarias:\nplantillas y CRM\nque cuidan tu número", nombre: "Milagros Bressani", foto: "fotos/milagros.jpg", pos: "50% 25%", panelW: 600, panelH: 720 },
 ];
