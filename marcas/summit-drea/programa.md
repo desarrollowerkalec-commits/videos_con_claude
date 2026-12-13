@@ -67,3 +67,19 @@ contesta" · 2:24:01 "¿Qué es mejor, un doctor general o un pediatra cirujano?
 **Afirmaciones de ella que no son verificables (si se usan, van atribuidas, entre comillas, sin presentarlas como dato):**
 "el canal de marketing inmobiliario e IA más grande del mundo de habla hispana", "YouTube es la plataforma de la
 que más se alimentan las IA", "quienes tienen marca personal son recomendados por ChatGPT/Gemini".
+
+## Enlaces oficiales de cada orador (de `summit.drea.com.ar/speakers`, 2026-12-13)
+
+Solo los que figuran en la web del Summit. Si un orador no tiene alguno, no se inventa: se le pide.
+
+| Orador | Web | Instagram | LinkedIn | Otros |
+|---|---|---|---|---|
+| Daniela Werkalec | https://www.danielawerkalec.com.ar | https://www.instagram.com/danielawerkalec/ | https://linkedin.com/in/mariadanielawerkalec | Werkalec & Asociados https://www.werkalecyasociados.com.ar · https://www.instagram.com/werkalec/ · DREA https://www.drea.com.ar |
+| Victor Olivari | https://www.victorolivari.com.ar/ | https://www.instagram.com/victorolivari/ | https://www.linkedin.com/in/victor-olivari-1b532aa4/ | |
+| Vane Monroe | https://vanemonroe.com/ | https://www.instagram.com/vanemonroe/ | https://linkedin.com/in/vanemonroe | Cracks Inmobiliarios https://mx.cracksinmobiliarios.com/ · Facebook https://www.facebook.com/vane.monroe |
+| Leo Larrea Velasco | https://leolarrea.com/ | https://www.instagram.com/leolarrea/ | https://www.linkedin.com/in/leolarreavelasco/ | Facebook https://www.facebook.com/leolarrea |
+| Gustavo Ortola | https://www.gustavoortola.com/ | https://www.instagram.com/gortola/ | https://linkedin.com/in/gustavo-ortola | InmoRadar https://inmoradar.tech/ |
+| Zeke Novarino | (no figura) | https://www.instagram.com/zeke.novarino/ | https://www.linkedin.com/in/zekenovarino/ | YouTube https://www.youtube.com/@ZekeNovarino |
+| Milagros Bressani | (no encontré enlaces propios; es del equipo de Daniela) | — | — | — |
+| Marcos Lewis | https://lmtm.com.ar/ | https://www.instagram.com/lewismarcos/ | — | |
+| Nelson Perdomo | https://www.nelsonperdomo.com/ | https://www.instagram.com/nelsonperdomooficial/ | — | YouTube https://www.youtube.com/@NelsonPerdomooficial · UMIN https://www.nelsonperdomo.com/umin-university-marketing-inmobiliario-2/ |
