@@ -43,7 +43,7 @@ export const CIERRES: Cierre[] = [
   // Marcos Lewis — [6:04:22] "no es necesariamente hacer contenido en volumen sino más bien en calidad y en profundidad del para qué lo estoy haciendo".
   { id: "cierre-marcos", kicker: "PARA LLEVARTE", lineas: ["Calidad y profundidad,", "no solo volumen."],
     bajada: "Antes de filmar, saber para qué hacés cada video.",
-    firma: "Marcos Lewis · Contenido inmobiliario que genera consultas" },
+    firma: "Marcos Lewis · CEO & Founder, LMTM" },
   // Nelson Perdomo — [7:18:46] "recuerden que conocimientos sin acción es pérdida de tiempo, así que apliquen todo lo que dieron".
   { id: "cierre-nelson", kicker: "PARA LLEVARTE", lineas: ["Conocimiento sin acción", "es pérdida de tiempo."],
     bajada: "Volvé a ver las grabaciones y aplicá lo que viste.",
