@@ -15,4 +15,7 @@ export const MINIATURAS: (MiniProps & { id: string })[] = [
   // Foto de 200×200: marco chico para no pixelarla.
   { id: "mini-gustavo", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Ver lo que otros", l2: "no ven.", size: 130,
     bajada: "InmoRadar: inteligencia de mercado con IA", nombre: "Gustavo Ortola", foto: "fotos/gustavo.jpeg", pos: "50% 30%", panelW: 480, panelH: 480 },
+  // Zeke Novarino — gancho [4:53:39] "el consejo principal es: hacé algo mañana, algo" (subtítulo automático: verificar contra audio). Foto 516×508.
+  { id: "mini-zeke", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Hacé algo", l2: "mañana. Algo.", size: 140,
+    bajada: "Chief AI Officer:\nel director de orquesta de la\ntecnología de tu inmobiliaria", nombre: "Zeke Novarino", foto: "fotos/zeke.png", pos: "50% 25%", panelW: 560, panelH: 560 },
 ];

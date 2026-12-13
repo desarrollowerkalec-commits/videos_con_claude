@@ -18,7 +18,7 @@ export const Miniatura: React.FC<MiniProps> = ({ kicker, l1, l2, bajada, nombre,
         <div style={{ marginTop: 28, fontSize: size, fontWeight: 700, lineHeight: 0.98, letterSpacing: "-0.035em", ...grad }}>{l1}</div>
         {l2 && <div style={{ fontSize: size, fontWeight: 700, lineHeight: 0.98, whiteSpace: "pre-line", letterSpacing: "-0.035em", color: "#F7FFFF" }}>{l2}</div>}
         <div style={{ width: 150, height: 10, borderRadius: 5, background: C.barrita, margin: "40px 0 34px" }} />
-        <div style={{ fontSize: 56, fontWeight: 500, lineHeight: 1.18, color: "#E6ECF2", textWrap: "balance" as any }}>{bajada}</div>
+        <div style={{ fontSize: 56, fontWeight: 500, lineHeight: 1.18, color: "#E6ECF2", whiteSpace: "pre-line", textWrap: "balance" as any }}>{bajada}</div>
       </div>
 
       {/* foto en marco de vidrio */}
