@@ -30,10 +30,11 @@ export const CIERRES: Cierre[] = [
   { id: "cierre-gustavo", kicker: "SU IDEA", lineas: ["Ver lo que otros no ven,", "hacer lo que otros no esperan."],
     bajada: "Mucha mente digital, mucho método y mucho corazón: el inmobiliario necesita cara.",
     firma: "Gustavo Ortola · InmoRadar: inteligencia de mercado con IA" },
-  // Zeke Novarino — [5:11:06] "cada uno tiene que encontrar su nicho, su traje y armárselo a medida" ·
-  // [5:10:50] "lo que tenemos que poner es cada vez más estrategia también en el negocio". (Verificar contra audio.)
-  { id: "cierre-zeke", kicker: "HACIA 2027", lineas: ["Encontrá tu nicho.", "Armalo a medida."],
-    bajada: "Con la IA capturando los datos, lo que queda es más estrategia en el negocio.",
+  // Zeke Novarino — [4:53:39] "el consejo principal es: hacé algo mañana, algo" · [4:56:43] "no es que la IA haga magia, es que tiene acceso a herramientas
+  // y datos" · [4:56:28] "2 horitas, 3 horitas de ponerse a pensar y a implementar esos primeros casos". Subtítulo automático de Zoom: verificar contra audio.
+  // (Reemplaza la versión anterior "Encontrá tu nicho. Armalo a medida.")
+  { id: "cierre-zeke", kicker: "SU CONSEJO", lineas: ["Hacé algo mañana.", "Algo."],
+    bajada: "No es que la IA haga magia: es que tiene acceso a herramientas y datos.",
     firma: "Zeke Novarino · Chief AI Officer (CAIO)" },
   // Milagros Bressani — [5:43:33] "conversaciones, no difusión… El tipo de WhatsApp correcto, las plantillas bien utilizadas y un CRM que cuide su número".
   { id: "cierre-milagros", kicker: "PARA LLEVARTE", lineas: ["Conversaciones,", "no difusión."],
