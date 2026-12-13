@@ -21,4 +21,7 @@ export const MINIATURAS: (MiniProps & { id: string })[] = [
   // Milagros Bressani — gancho [5:43:33] "conversaciones, no difusión" (subtítulo automático: verificar contra audio). Foto 1122×1402.
   { id: "mini-milagros", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Conversaciones,", l2: "no difusión.", size: 128,
     bajada: "WhatsApp para inmobiliarias:\nplantillas y CRM\nque cuidan tu número", nombre: "Milagros Bressani", foto: "fotos/milagros.jpg", pos: "50% 25%", panelW: 600, panelH: 720 },
+  // Marcos Lewis — gancho [5:53:48] "tiene que tener definido previamente el para qué y para quién" (subtítulo automático: verificar contra audio). Foto 280×280 (la más chica: marco chico para no pixelar).
+  { id: "mini-marcos", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Antes de filmar:", l2: "¿para qué y\npara quién?", size: 112,
+    bajada: "Video inmobiliario:\nestrategia, equipo, drones e IA", nombre: "Marcos Lewis", foto: "fotos/marcos.jpg", pos: "50% 25%", panelW: 380, panelH: 380 },
 ];

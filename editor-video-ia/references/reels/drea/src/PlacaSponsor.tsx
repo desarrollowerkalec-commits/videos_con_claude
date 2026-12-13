@@ -1,11 +1,12 @@
 // Placa de apertura de sponsor — tarjeta de vidrio DREA (1920×1080, 6 s). Sin logo oficial: monograma "2" con dos pulsos de "clic".
 import React from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { C, FPS, Fondo, Barrido, Tarjeta, Wordmark, prog, useFonts } from "./kit";
 
 export type SponsorProps = {
   nombre: string;        // "2Clics"
-  monograma: string;     // "2"
+  monograma: string;     // "2" (se usa si no hay ícono)
+  icono?: string;        // PNG en public/ (logo oficial recortado); si está, va sobre disco blanco
   kicker?: string;       // default "SPONSOR DEL SUMMIT"
   descriptor: string;    // qué hace, una línea
   bajada?: string;       // quién presenta
@@ -54,8 +55,8 @@ export const PlacaSponsor: React.FC<SponsorProps> = (p) => {
             <div style={{ position: "absolute", inset: 0, borderRadius: "50%", opacity: disco, filter: `blur(${(1 - disco) * 14}px)`,
               transform: `scale(${(0.86 + 0.14 * disco) * (1 - 0.045 * hundir)})`,
               background: `conic-gradient(from ${ang}deg, #23D99A, #18C1D1, #C6A94F, #18C1D1, #23D99A)`, boxShadow: "0 0 70px rgba(35,217,154,.28)" }}>
-              <div style={{ position: "absolute", inset: 10, borderRadius: "50%", background: "linear-gradient(160deg,#0C3A3F,#08242B)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <span style={{ fontWeight: 700, fontSize: 250, lineHeight: 1, letterSpacing: "-0.04em", background: C.grad, WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent" }}>{p.monograma}</span>
+              <div style={{ position: "absolute", inset: 10, borderRadius: "50%", background: p.icono ? "#FFFFFF" : "linear-gradient(160deg,#0C3A3F,#08242B)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                {p.icono ? <Img src={staticFile(p.icono)} style={{ width: 270, height: "auto" }} /> : <span style={{ fontWeight: 700, fontSize: 250, lineHeight: 1, letterSpacing: "-0.04em", background: C.grad, WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent" }}>{p.monograma}</span>}
               </div>
             </div>
           </div>
