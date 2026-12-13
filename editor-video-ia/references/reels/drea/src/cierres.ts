@@ -24,10 +24,11 @@ export const CIERRES: Cierre[] = [
   { id: "cierre-leo", kicker: "EN RESUMEN", lineas: ["¿Qué nos hace distintos?", "Seguí construyéndolo."],
     bajada: "Y validarlo con lo que las personas realmente perciben, no con lo que creemos.",
     firma: "Leo Larrea Velasco · Marca personal que genera consultas" },
-  // Gustavo Ortola — [4:30:17] "una de las anclas fundamentales es trabajar en red, o sea, es información, tecnología, marketing, procesos" ·
-  // [4:30:01] "potenciado por otros colegas" · [4:31:30] "con toda la tecnología, con todos los procesos y con cara". (Verificar contra audio.)
-  { id: "cierre-gustavo", kicker: "HACIA 2027", lineas: ["Trabajar en red,", "con tecnología y con cara."],
-    bajada: "Información, tecnología, marketing y procesos, potenciados por otros colegas.",
+  // Gustavo Ortola — [4:09:39] "pensar estratégicamente implica ver lo que otros no ven para hacer lo que otros no esperan que hagamos" (lo presenta como
+  // algo que "siempre muestro") · [4:08:24] "mucha mente digital, mucho método, pero mucho corazón" · [4:08:39] "el inmobiliario necesita cara".
+  // Subtítulo automático de Zoom: verificar contra audio. (Reemplaza la versión anterior "Trabajar en red…", que salía de una charla de tendencias.)
+  { id: "cierre-gustavo", kicker: "SU IDEA", lineas: ["Ver lo que otros no ven,", "hacer lo que otros no esperan."],
+    bajada: "Mucha mente digital, mucho método y mucho corazón: el inmobiliario necesita cara.",
     firma: "Gustavo Ortola · InmoRadar: inteligencia de mercado con IA" },
   // Zeke Novarino — [5:11:06] "cada uno tiene que encontrar su nicho, su traje y armárselo a medida" ·
   // [5:10:50] "lo que tenemos que poner es cada vez más estrategia también en el negocio". (Verificar contra audio.)
