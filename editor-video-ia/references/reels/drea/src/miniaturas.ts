@@ -30,4 +30,7 @@ export const MINIATURAS: (MiniProps & { id: string })[] = [
   // GFI — gancho: cierre del video [8:50] "De colega a colega crecemos todos" (audio transcripto con Whisper). Logo oficial sobre panel negro.
   { id: "mini-gfi", kicker: "SUMMIT DREA 2026 · PRESENTACIÓN", l1: "De colega", l2: "a colega.", size: 150,
     bajada: "Grupo Foro Inmobiliario:\nla plataforma de los\ncorredores matriculados", nombre: "GFI", foto: "logos/gfi-logo.png", pos: "50% 50%", panelW: 560, panelH: 560, logo: true, panelBg: "#000000" },
+  // Nelson Perdomo — gancho [7:02:49] "Llévense esta palabra: simplicidad" (subtítulo automático: verificar contra audio). Foto 580×580.
+  { id: "mini-nelson", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Llevate una palabra:", l2: "simplicidad.", size: 104,
+    bajada: "Marca, tráfico, automatización\ny escala: el Método Inercia con IA", nombre: "Nelson Perdomo", foto: "fotos/nelson.jpg", pos: "50% 22%", panelW: 520, panelH: 560 },
 ];

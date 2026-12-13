@@ -47,7 +47,7 @@ export const CIERRES: Cierre[] = [
   // Nelson Perdomo — [7:18:46] "recuerden que conocimientos sin acción es pérdida de tiempo, así que apliquen todo lo que dieron".
   { id: "cierre-nelson", kicker: "PARA LLEVARTE", lineas: ["Conocimiento sin acción", "es pérdida de tiempo."],
     bajada: "Volvé a ver las grabaciones y aplicá lo que viste.",
-    firma: "Nelson Perdomo · Marketing inmobiliario con IA en 2027" },
+    firma: "Nelson Perdomo · Fundador de UMIN" },
   // 2clics (sponsor) — [6:06:36–6:06:51] "cargar todas tus propiedades y difundirlas en los principales portales… todas las consultas que recibas van a ir a parar a la misma aplicación. Todo centralizado en un mismo lugar" (subtítulo automático: verificar contra audio). Cierre de su demo: 6:13:54–6:14:19 (QR de registro; descuento por venir del Summit: NO se pone, no verificado).
   { id: "cierre-2clics", kicker: "SPONSOR DEL SUMMIT", lineas: ["Todo centralizado", "en un mismo lugar."],
     bajada: "Cargá tus propiedades, difundilas en los portales y recibí las consultas en la misma aplicación.",
