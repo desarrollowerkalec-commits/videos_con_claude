@@ -8,4 +8,10 @@ export const CIERRES: Cierre[] = [
   { id: "cierre-daniela", kicker: "EL DESAFÍO", lineas: ["Deleguen lo repetitivo.", "Potencien lo humano."],
     bajada: "En 30 días o menos, identifiquen las tareas que pueden delegar y empiecen a armar sus primeros agentes de IA.",
     firma: "Daniela Werkalec · Del CRM al ARM: agentes de IA para tu inmobiliaria" },
+  // Victor Olivari — [1:41:12] "El profesional que incorpora … inteligencia artificial no se vuelve menos humano" ·
+  // [1:41:31] "Nos volvemos más disponibles, también nos volvemos más precisos y, por supuesto, eso nos vuelve más confiables" ·
+  // [1:41:05] "yo soy un defensor del ser humano" · [1:37:14] "una nueva especie inmobiliaria". (Subtítulo automático de Zoom: verificar contra audio.)
+  { id: "cierre-victor", kicker: "LA IDEA CENTRAL", lineas: ["Más disponibles.", "Más precisos.", "Más confiables."],
+    bajada: "El profesional que incorpora inteligencia artificial no se vuelve menos humano.",
+    firma: "Victor Olivari · Tasaciones, ventas y alquileres con IA" },
 ];
