@@ -5,4 +5,7 @@ export const MINIATURAS: (MiniProps & { id: string })[] = [
   // Victor Olivari — portada de la clase (Hotmart). Foto de 480×480: panel cuadrado para no estirarla.
   { id: "mini-victor", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Tasaciones,", l2: "ventas y alquileres con IA", size: 118,
     bajada: "Cómo usar inteligencia artificial sin dejar de saber tasar", nombre: "Victor Olivari", foto: "fotos/victor.jpg", pos: "50% 20%", panelW: 600, panelH: 600 },
+  // Vane Monroe — título B (contenido real de la charla), no el de la web.
+  { id: "mini-vane", kicker: "SUMMIT DREA 2026 · ENTREVISTA", l1: "Lo que la IA", l2: "necesita saber\nde vos", size: 118,
+    bajada: "Contexto, nicho y visibilidad", nombre: "Vane Monroe", foto: "escenario.jpg", pos: "48% 30%" },
 ];
