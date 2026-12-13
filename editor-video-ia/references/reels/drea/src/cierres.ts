@@ -55,5 +55,5 @@ export const CIERRES: Cierre[] = [
   // GFI — [8:31 y 8:50 del video GFI.mp4] "hecha por y para los corredores inmobiliarios… De colega a colega crecemos todos". Sin precios ni "gratis" (vigencia incierta; la web del Summit dice que los beneficios de empresas no van en las grabaciones).
   { id: "cierre-gfi", kicker: "SU MENSAJE FINAL", lineas: ["De colega a colega,", "crecemos todos."],
     bajada: "Una plataforma hecha por y para los corredores inmobiliarios matriculados.",
-    firma: "Grupo Foro Inmobiliario · foroinmobiliario.com.ar" },
+    firma: "Gonzalo Puche · Founder de GFI · foroinmobiliario.com.ar" },
 ];
