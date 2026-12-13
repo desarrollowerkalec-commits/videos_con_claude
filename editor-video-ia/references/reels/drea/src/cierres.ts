@@ -14,4 +14,9 @@ export const CIERRES: Cierre[] = [
   { id: "cierre-victor", kicker: "LA IDEA CENTRAL", lineas: ["Más disponibles.", "Más precisos.", "Más confiables."],
     bajada: "El profesional que incorpora inteligencia artificial no se vuelve menos humano.",
     firma: "Victor Olivari · Tasaciones, ventas y alquileres con IA" },
+  // Vane Monroe — [2:26:00] "no tengan miedo, crean en ustedes mismos, empiecen por algo, paso a pasito, todo es un proceso, como en la vida,
+  // es mejor empezar con miedo a jamás empezar" · [2:19:50] "pícale el botón, ¿qué te va a pasar? Nada". (Subtítulo automático de Zoom: verificar contra audio.)
+  { id: "cierre-vane", kicker: "SU MENSAJE FINAL", lineas: ["Es mejor empezar con miedo", "que jamás empezar."],
+    bajada: "Paso a pasito: todo es un proceso, como en la vida.",
+    firma: "Vane Monroe · Contexto, nicho y visibilidad: lo que la IA necesita saber de vos" },
 ];
