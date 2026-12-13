@@ -19,4 +19,31 @@ export const CIERRES: Cierre[] = [
   { id: "cierre-vane", kicker: "SU MENSAJE FINAL", lineas: ["Es mejor empezar con miedo", "que jamás empezar."],
     bajada: "Paso a pasito: todo es un proceso, como en la vida.",
     firma: "Vane Monroe · Contexto, nicho y visibilidad: lo que la IA necesita saber de vos" },
+  // Leo Larrea Velasco — [3:51:17] "qué nos hace distinto, cuál es nuestro diferencial y seguir trabajando para construir ese diferencial" ·
+  // [3:51:33] "ver realmente si lo que yo creo que me diferencia es lo que las personas perciben". (Subtítulo automático: verificar contra audio.)
+  { id: "cierre-leo", kicker: "EN RESUMEN", lineas: ["¿Qué nos hace distintos?", "Seguí construyéndolo."],
+    bajada: "Y validarlo con lo que las personas realmente perciben, no con lo que creemos.",
+    firma: "Leo Larrea Velasco · Marca personal que genera consultas" },
+  // Gustavo Ortola — [4:30:17] "una de las anclas fundamentales es trabajar en red, o sea, es información, tecnología, marketing, procesos" ·
+  // [4:30:01] "potenciado por otros colegas" · [4:31:30] "con toda la tecnología, con todos los procesos y con cara". (Verificar contra audio.)
+  { id: "cierre-gustavo", kicker: "HACIA 2027", lineas: ["Trabajar en red,", "con tecnología y con cara."],
+    bajada: "Información, tecnología, marketing y procesos, potenciados por otros colegas.",
+    firma: "Gustavo Ortola · InmoRadar: inteligencia de mercado con IA" },
+  // Zeke Novarino — [5:11:06] "cada uno tiene que encontrar su nicho, su traje y armárselo a medida" ·
+  // [5:10:50] "lo que tenemos que poner es cada vez más estrategia también en el negocio". (Verificar contra audio.)
+  { id: "cierre-zeke", kicker: "HACIA 2027", lineas: ["Encontrá tu nicho.", "Armalo a medida."],
+    bajada: "Con la IA capturando los datos, lo que queda es más estrategia en el negocio.",
+    firma: "Zeke Novarino · Chief AI Officer (CAIO)" },
+  // Milagros Bressani — [5:43:33] "conversaciones, no difusión… El tipo de WhatsApp correcto, las plantillas bien utilizadas y un CRM que cuide su número".
+  { id: "cierre-milagros", kicker: "PARA LLEVARTE", lineas: ["Conversaciones,", "no difusión."],
+    bajada: "El WhatsApp correcto, las plantillas bien utilizadas y un CRM que cuide tu número.",
+    firma: "Milagros Bressani · WhatsApp 2027: difusiones que cuidan tu línea y tu presupuesto" },
+  // Marcos Lewis — [6:04:22] "no es necesariamente hacer contenido en volumen sino más bien en calidad y en profundidad del para qué lo estoy haciendo".
+  { id: "cierre-marcos", kicker: "PARA LLEVARTE", lineas: ["Calidad y profundidad,", "no solo volumen."],
+    bajada: "Antes de filmar, saber para qué hacés cada video.",
+    firma: "Marcos Lewis · Contenido inmobiliario que genera consultas" },
+  // Nelson Perdomo — [7:18:46] "recuerden que conocimientos sin acción es pérdida de tiempo, así que apliquen todo lo que dieron".
+  { id: "cierre-nelson", kicker: "PARA LLEVARTE", lineas: ["Conocimiento sin acción", "es pérdida de tiempo."],
+    bajada: "Volvé a ver las grabaciones y aplicá lo que viste.",
+    firma: "Nelson Perdomo · Marketing inmobiliario con IA en 2027" },
 ];
