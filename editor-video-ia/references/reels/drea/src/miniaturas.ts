@@ -24,4 +24,7 @@ export const MINIATURAS: (MiniProps & { id: string })[] = [
   // Marcos Lewis — gancho [5:53:48] "tiene que tener definido previamente el para qué y para quién" (subtítulo automático: verificar contra audio). Foto 280×280 (la más chica: marco chico para no pixelar).
   { id: "mini-marcos", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Antes de filmar:", l2: "¿para qué y\npara quién?", size: 112,
     bajada: "Video inmobiliario:\nestrategia, equipo, drones e IA", nombre: "Marcos Lewis", foto: "fotos/marcos.jpg", pos: "50% 25%", panelW: 380, panelH: 380 },
+  // 2clics (sponsor) — gancho [6:08:05] "hago un clic, elijo página web y 2 clics y listo, difundido" (subtítulo automático: verificar contra audio). Sin foto: va el logo oficial sobre panel blanco.
+  { id: "mini-2clics", kicker: "SUMMIT DREA 2026 · SPONSOR", l1: "Cargá una vez.", l2: "Difundí con\ndos clics.", size: 116,
+    bajada: "Propiedades, portales y consultas\nen un solo lugar", nombre: "2clics", foto: "logos/2clics-logo-recorte.png", pos: "50% 50%", panelW: 600, panelH: 360, logo: true },
 ];
