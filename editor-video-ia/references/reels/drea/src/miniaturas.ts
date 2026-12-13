@@ -8,4 +8,7 @@ export const MINIATURAS: (MiniProps & { id: string })[] = [
   // Vane Monroe — título B (contenido real de la charla), no el de la web.
   { id: "mini-vane", kicker: "SUMMIT DREA 2026 · ENTREVISTA", l1: "Lo que la IA", l2: "necesita saber\nde vos", size: 118,
     bajada: "Contexto, nicho y visibilidad", nombre: "Vane Monroe", foto: "escenario.jpg", pos: "48% 30%" },
+  // Leo Larrea Velasco — gancho [3:18:39] "Si no te conocen, ¿cómo te van a contratar?" (subtítulo automático: verificar contra audio).
+  { id: "mini-leo", kicker: "SUMMIT DREA 2026 · CLASE", l1: "Si no te conocen,", l2: "¿cómo te van a\ncontratar?", size: 118,
+    bajada: "Marca personal que genera consultas", nombre: "Leo Larrea Velasco", foto: "fotos/leo.jpeg", pos: "50% 30%", panelW: 600, panelH: 600 },
 ];
